@@ -1,0 +1,1 @@
+import{aE as n,aV as a,y as e,r,a as t}from"./index-DWgxK7ep.js";function i(i){const s=n(i,null);if(s){const n=t(),{add:r,remove:i,internalChildren:d}=s;r(n),a((()=>i(n)));return{parent:s,index:e((()=>d.indexOf(n)))}}return{parent:null,index:r(-1)}}export{i as u};
